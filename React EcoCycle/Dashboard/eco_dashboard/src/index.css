@@ -1,0 +1,32 @@
+/* Neon / Apple Green Text */
+.text-main {
+  color: #8db600 !important; /* or #39ff14 for more neon */
+  /* text-shadow: 0 0 3px #69f1d7, 0 0 6px #69f1d7; */
+}
+
+.dark-placeholder::placeholder {
+  color: #dddddd !important; /* light white */
+  opacity: 1;
+}
+.white-calendar {
+  position: relative;
+  background-color: transparent;
+  color: white;
+  border: 1px solid #444;
+  font-size: 0.85rem;
+  width: 150px;
+  padding-right: 28px; /* leave space for icon */
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.white-calendar::-webkit-calendar-picker-indicator {
+  filter: invert(1); /* turns icon white */
+  cursor: pointer;
+}
+
+
+.bg-main{
+  background-color: #8db600 !important; /* or #39ff14 for more neon */
+
+}
